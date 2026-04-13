@@ -32,6 +32,7 @@ print("Goles anotados:", goles)
 
 if goles == 3:
     print("¡Eres el mejor!")
+    print("🔥 Perfecto, no fallaste ningún penal 🔥")
 elif goles == 2:
     print("¡Eres un buen tirador!")
 elif goles == 1:
